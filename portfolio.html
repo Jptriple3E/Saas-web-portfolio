@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studio Log — Web Design for Local Businesses</title>
+<meta name="description" content="Websites built for real estate, construction, and hospitality businesses. Free mockup before you commit.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Studio Log — Web Design for Local Businesses">
+<meta property="og:description" content="Premium, conversion-focused websites for real estate agents, contractors, and local service businesses. Free mockup before any commitment.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Studio Log — Web Design for Local Businesses">
+<meta name="twitter:description" content="Premium, conversion-focused websites for real estate agents, contractors, and local service businesses.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Studio Log",
+  "description": "Web design and development studio building conversion-focused websites for real estate agents, contractors, and local service businesses.",
+  "email": "jpdigitalai@gmail.com",
+  "areaServed": "Worldwide",
+  "sameAs": [],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "name": "Launch Site",
+      "priceCurrency": "USD",
+      "price": "500",
+      "description": "Multi-page custom website, mobile-first and conversion-focused, delivered in about a week."
+    },
+    {
+      "@type": "Offer",
+      "name": "Care Plan",
+      "priceCurrency": "USD",
+      "price": "150",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "150",
+        "priceCurrency": "USD",
+        "unitText": "MONTH"
+      },
+      "description": "Hosting, up to two monthly content updates, uptime and SEO checks."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does the free mockup work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Send your business name and city. You'll receive a real homepage concept back at no charge and with no obligation to continue."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What industries does Studio Log build for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Primarily real estate agencies, construction and renovation companies, and local hospitality businesses such as salons."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does a website cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A launch site starts at $500 to $800 as a flat fee. An optional care plan with hosting and monthly updates is $150 per month."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does a build take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Typically about one week from an approved mockup to a live, launch-ready site."
+      }
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#161A22;
+    --paper:#EDEFF2;
+    --panel:#F8F9FB;
+    --navy:#16233F;
+    --brass:#B08A3E;
+    --brass-dim:#8f7333;
+    --clay:#8B5E3C;
+    --teal:#2F5D62;
+    --line:#D7DAE0;
+    --muted:#5B6270;
+    --display: 'Newsreader', serif;
+    --body: 'Inter', sans-serif;
+    --mono: 'IBM Plex Mono', monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--body);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px;}
+
+  /* focus visibility */
+  a:focus-visible, button:focus-visible{outline:2px solid var(--brass); outline-offset:3px;}
+
+  @media (prefers-reduced-motion: reduce){
+    .marquee-track{animation:none !important;}
+    html{scroll-behavior:auto;}
+  }
+
+  /* ---------- Ticker ---------- */
+  .ticker{
+    background:var(--navy);
+    color:var(--brass);
+    overflow:hidden;
+    white-space:nowrap;
+    border-bottom:1px solid rgba(176,138,62,0.25);
+  }
+  .marquee-track{
+    display:inline-flex;
+    animation:scroll 38s linear infinite;
+    font-family:var(--mono);
+    font-size:12px;
+    letter-spacing:0.06em;
+    padding:10px 0;
+  }
+  .marquee-track span{padding:0 28px; opacity:0.9;}
+  .marquee-track span.dot{color:rgba(176,138,62,0.5);}
+  @keyframes scroll{
+    from{transform:translateX(0);}
+    to{transform:translateX(-50%);}
+  }
+
+  /* ---------- Nav ---------- */
+  nav{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:20px 0;
+  }
+  .brand{
+    font-family:var(--display);
+    font-style:italic;
+    font-weight:500;
+    font-size:20px;
+  }
+  .nav-links{display:flex; align-items:center; gap:28px;}
+  .nav-links a{
+    font-size:14px;
+    text-decoration:none;
+    color:var(--muted);
+  }
+  .nav-links a:hover{color:var(--ink);}
+  .btn{
+    display:inline-block;
+    font-family:var(--body);
+    font-weight:600;
+    font-size:14px;
+    text-decoration:none;
+    padding:11px 20px;
+    border-radius:2px;
+    border:1px solid var(--ink);
+    color:var(--ink);
+    background:transparent;
+    transition:background .15s ease, color .15s ease;
+  }
+  .btn:hover{background:var(--ink); color:var(--paper);}
+  .btn-brass{
+    background:var(--brass);
+    border-color:var(--brass);
+    color:#fff;
+  }
+  .btn-brass:hover{background:var(--brass-dim); border-color:var(--brass-dim); color:#fff;}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:64px 0 56px;}
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:12px;
+    letter-spacing:0.08em;
+    color:var(--teal);
+    text-transform:uppercase;
+    margin-bottom:18px;
+  }
+  h1{
+    font-family:var(--display);
+    font-weight:500;
+    font-size:clamp(34px, 6vw, 56px);
+    line-height:1.08;
+    letter-spacing:-0.01em;
+    max-width:14ch;
+  }
+  h1 em{font-style:italic; color:var(--brass-dim); font-weight:500;}
+  .hero-sub{
+    margin-top:22px;
+    font-size:17px;
+    color:var(--muted);
+    max-width:46ch;
+    line-height:1.6;
+  }
+  .hero-actions{
+    display:flex;
+    flex-wrap:wrap;
+    gap:14px;
+    margin-top:32px;
+  }
+  .hero-note{
+    margin-top:20px;
+    font-family:var(--mono);
+    font-size:12.5px;
+    color:var(--muted);
+  }
+
+  /* ---------- Section shared ---------- */
+  section{padding:56px 0;}
+  .section-head{
+    display:flex;
+    align-items:flex-end;
+    justify-content:space-between;
+    gap:24px;
+    margin-bottom:36px;
+    border-bottom:1px solid var(--line);
+    padding-bottom:20px;
+  }
+  .section-head h2{
+    font-family:var(--display);
+    font-weight:500;
+    font-size:clamp(24px,4vw,32px);
+  }
+  .section-head p{
+    font-family:var(--mono);
+    font-size:12px;
+    color:var(--muted);
+    text-align:right;
+    letter-spacing:0.04em;
+  }
+
+  /* ---------- Case studies (spec-sheet rows) ---------- */
+  .case{
+    display:grid;
+    grid-template-columns:120px 1fr 200px;
+    gap:24px;
+    padding:28px 0;
+    border-bottom:1px solid var(--line);
+    align-items:start;
+  }
+  .case:first-of-type{padding-top:0;}
+  .tag{
+    display:inline-block;
+    font-family:var(--mono);
+    font-size:10.5px;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    padding:5px 9px;
+    border-radius:2px;
+    color:#fff;
+    white-space:nowrap;
+  }
+  .tag-re{background:var(--navy);}
+  .tag-con{background:var(--clay);}
+  .tag-hosp{background:var(--teal);}
+  .case h3{
+    font-family:var(--display);
+    font-weight:500;
+    font-size:22px;
+    margin-bottom:6px;
+  }
+  .case .loc{
+    font-family:var(--mono);
+    font-size:12px;
+    color:var(--muted);
+    margin-bottom:12px;
+    display:block;
+  }
+  .case p{
+    font-size:14.5px;
+    color:var(--ink);
+    max-width:56ch;
+    line-height:1.6;
+  }
+  .stack{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+    margin-top:14px;
+  }
+  .chip{
+    font-family:var(--mono);
+    font-size:11px;
+    color:var(--muted);
+    border:1px solid var(--line);
+    padding:4px 8px;
+    border-radius:2px;
+  }
+  .case .status{
+    text-align:right;
+    font-family:var(--mono);
+    font-size:11.5px;
+    color:var(--muted);
+  }
+  .case .status strong{
+    display:block;
+    color:var(--ink);
+    font-family:var(--body);
+    font-weight:600;
+    font-size:13px;
+    margin-bottom:4px;
+  }
+
+  @media (max-width:720px){
+    .case{grid-template-columns:1fr; gap:10px;}
+    .case .status{text-align:left; padding-top:6px;}
+  }
+
+  /* ---------- Process ---------- */
+  .process-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:28px;
+  }
+  .step{
+    background:var(--panel);
+    border:1px solid var(--line);
+    padding:26px 22px;
+  }
+  .step .num{
+    font-family:var(--display);
+    font-style:italic;
+    font-size:28px;
+    color:var(--brass-dim);
+    margin-bottom:14px;
+    display:block;
+  }
+  .step h3{
+    font-family:var(--body);
+    font-weight:700;
+    font-size:16px;
+    margin-bottom:8px;
+  }
+  .step p{font-size:14px; color:var(--muted); line-height:1.6;}
+  @media (max-width:720px){.process-grid{grid-template-columns:1fr;}}
+
+  /* ---------- Pricing ---------- */
+  .price-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:24px;
+  }
+  .price-card{
+    border:1px solid var(--line);
+    background:var(--panel);
+    padding:32px 28px;
+  }
+  .price-card.featured{
+    border-color:var(--brass);
+    background:#fff;
+    position:relative;
+  }
+  .price-card h3{
+    font-family:var(--display);
+    font-weight:500;
+    font-size:20px;
+    margin-bottom:6px;
+  }
+  .price-card .amount{
+    font-family:var(--display);
+    font-size:36px;
+    margin:14px 0 4px;
+  }
+  .price-card .amount span{font-size:14px; font-family:var(--body); color:var(--muted); font-weight:400;}
+  .price-card ul{list-style:none; margin-top:18px;}
+  .price-card li{
+    font-size:13.5px;
+    color:var(--muted);
+    padding:8px 0;
+    border-top:1px solid var(--line);
+  }
+  .price-card li:first-child{border-top:none;}
+  @media (max-width:720px){.price-grid{grid-template-columns:1fr;}}
+
+  /* ---------- Contact / footer ---------- */
+  .contact{
+    background:var(--navy);
+    color:#fff;
+  }
+  .contact h2{
+    font-family:var(--display);
+    font-weight:500;
+    font-size:clamp(26px,5vw,38px);
+    max-width:16ch;
+  }
+  .contact p{
+    color:rgba(255,255,255,0.7);
+    max-width:44ch;
+    margin-top:16px;
+    font-size:15px;
+  }
+  .contact-actions{
+    display:flex;
+    flex-wrap:wrap;
+    gap:14px;
+    margin-top:28px;
+  }
+  .contact .btn{border-color:rgba(255,255,255,0.4); color:#fff;}
+  .contact .btn:hover{background:#fff; color:var(--navy);}
+  footer{
+    padding:22px 0;
+    font-family:var(--mono);
+    font-size:11.5px;
+    color:rgba(255,255,255,0.45);
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:8px;
+    border-top:1px solid rgba(255,255,255,0.12);
+  }
+</style>
+</head>
+<body>
+
+<div class="ticker" aria-hidden="true">
+  <div class="marquee-track">
+    <span>MIAMI, FL — REAL ESTATE</span><span class="dot">·</span>
+    <span>AWKA, NIGERIA — REAL ESTATE</span><span class="dot">·</span>
+    <span>BROOKLYN, NY — CONSTRUCTION</span><span class="dot">·</span>
+    <span>NEW YORK, NY — HOSPITALITY</span><span class="dot">·</span>
+    <span>MIAMI, FL — REAL ESTATE</span><span class="dot">·</span>
+    <span>MIAMI, FL — REAL ESTATE</span><span class="dot">·</span>
+    <span>AWKA, NIGERIA — REAL ESTATE</span><span class="dot">·</span>
+    <span>BROOKLYN, NY — CONSTRUCTION</span><span class="dot">·</span>
+    <span>NEW YORK, NY — HOSPITALITY</span><span class="dot">·</span>
+    <span>MIAMI, FL — REAL ESTATE</span><span class="dot">·</span>
+  </div>
+</div>
+
+<div class="wrap">
+  <nav>
+    <div class="brand">Studio Log</div>
+    <div class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#process">Process</a>
+      <a href="#pricing">Pricing</a>
+      <a class="btn btn-brass" href="#contact">Get a free mockup</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow">Web design for local businesses</div>
+    <h1>Sites built for businesses that <em>sell property, build houses,</em> and cut hair.</h1>
+    <p class="hero-sub">A small studio that builds fast, conversion-focused websites for real estate agents, contractors, and local service businesses — starting with a free mockup, no obligation.</p>
+    <div class="hero-actions">
+      <a class="btn btn-brass" href="#contact">Request a free mockup</a>
+      <a class="btn" href="#work">See recent builds</a>
+    </div>
+    <div class="hero-note">No fabricated reviews, stats, or credentials — every case study below is a real, fully designed and built site, offered as a free concept before any commitment.</div>
+  </section>
+
+  <section id="work">
+    <div class="section-head">
+      <h2>Concept builds</h2>
+      <p>5 PROJECTS<br>3 INDUSTRIES</p>
+    </div>
+
+    <div class="case">
+      <div><span class="tag tag-re">Real Estate</span></div>
+      <div>
+        <h3>Miami Is Home</h3>
+        <span class="loc">David Freed · Compass · Miami, FL</span>
+        <p>Multi-page site for a Miami luxury market agent — buyer, seller, and area pages covering Brickell, Coral Gables, Coconut Grove, and Miami Beach, with lead capture throughout (home valuation, buyer/seller guides, appointment requests) and a sticky mobile call-to-action bar.</p>
+        <div class="stack"><span class="chip">HTML/CSS/JS</span><span class="chip">Mobile-first</span><span class="chip">Lead capture</span></div>
+      </div>
+      <div class="status"><strong>Concept build</strong>Free mockup</div>
+    </div>
+
+    <div class="case">
+      <div><span class="tag tag-re">Real Estate</span></div>
+      <div>
+        <h3>Dream Land Group Real Estate</h3>
+        <span class="loc">Brickell Bay Dr · Miami, FL</span>
+        <p>Full lead-generation platform covering buy, rent, sell, and invest — property search and detail pages, a showing-request system, buyer/seller/valuation forms, and WhatsApp, call, and email CTAs throughout.</p>
+        <div class="stack"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Tailwind</span></div>
+      </div>
+      <div class="status"><strong>Concept build</strong>Free mockup</div>
+    </div>
+
+    <div class="case">
+      <div><span class="tag tag-re">Real Estate</span></div>
+      <div>
+        <h3>iLand Real Estate</h3>
+        <span class="loc">Awka, Anambra State, Nigeria</span>
+        <p>Site covering sales, acquisition, rentals, property management, investment, and marketing services — home, about, properties, services, and contact pages, plus a reusable property detail template.</p>
+        <div class="stack"><span class="chip">HTML/CSS/JS</span><span class="chip">Reusable templates</span></div>
+      </div>
+      <div class="status"><strong>Concept build</strong>Free mockup</div>
+    </div>
+
+    <div class="case">
+      <div><span class="tag tag-con">Construction</span></div>
+      <div>
+        <h3>American Flag Constructions</h3>
+        <span class="loc">Brooklyn, NY</span>
+        <p>Site for a general construction and renovation company covering general construction, remodeling, and interior/exterior work — built with neutral, honest copy in place of unverified claims.</p>
+        <div class="stack"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Tailwind</span></div>
+      </div>
+      <div class="status"><strong>Concept build</strong>Free mockup</div>
+    </div>
+
+    <div class="case">
+      <div><span class="tag tag-hosp">Hospitality</span></div>
+      <div>
+        <h3>&amp; Plus Salon</h3>
+        <span class="loc">Allen St · New York, NY</span>
+        <p>Concept and full build for a salon that had only an Instagram link listed as its website — an editorial, magazine-style design in an ink, cream, and brass palette, built from the salon's real hours, rating, and stylist names.</p>
+        <div class="stack"><span class="chip">Static site</span><span class="chip">Editorial design</span></div>
+      </div>
+      <div class="status"><strong>Concept build</strong>Sent as free mockup</div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="section-head">
+      <h2>How it works</h2>
+      <p>THREE STEPS</p>
+    </div>
+    <div class="process-grid">
+      <div class="step">
+        <span class="num">i.</span>
+        <h3>Free mockup</h3>
+        <p>Send over your business and current site (or lack of one). You get a real homepage concept back — no charge, no obligation.</p>
+      </div>
+      <div class="step">
+        <span class="num">ii.</span>
+        <h3>Build</h3>
+        <p>If you like the direction, the full multi-page site gets built around it — typically within a week.</p>
+      </div>
+      <div class="step">
+        <span class="num">iii.</span>
+        <h3>Launch</h3>
+        <p>Site goes live on your domain. Ongoing updates and hosting available as a monthly plan.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="section-head">
+      <h2>Pricing</h2>
+      <p>STARTING RATES</p>
+    </div>
+    <div class="price-grid">
+      <div class="price-card">
+        <h3>Launch Site</h3>
+        <div class="amount">$500–800<span> flat</span></div>
+        <ul>
+          <li>Multi-page custom site</li>
+          <li>Mobile-first, conversion-focused</li>
+          <li>Lead capture forms built in</li>
+          <li>Delivered in about a week</li>
+        </ul>
+      </div>
+      <div class="price-card featured">
+        <h3>Care Plan</h3>
+        <div class="amount">$150<span> / month</span></div>
+        <ul>
+          <li>Hosting included</li>
+          <li>Up to 2 content updates monthly</li>
+          <li>Uptime and basic SEO checks</li>
+          <li>Priority turnaround on changes</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section id="faq">
+    <div class="section-head">
+      <h2>Common questions</h2>
+      <p>FOR AGENTS &amp; OWNERS</p>
+    </div>
+    <div class="case">
+      <div><span class="tag tag-re" style="background:var(--muted)">Q</span></div>
+      <div>
+        <h3 style="font-size:17px;">How does the free mockup work?</h3>
+        <p>Send your business name and city. You get a real homepage concept back at no charge, with no obligation to continue.</p>
+      </div>
+      <div></div>
+    </div>
+    <div class="case">
+      <div><span class="tag tag-re" style="background:var(--muted)">Q</span></div>
+      <div>
+        <h3 style="font-size:17px;">What industries do you build for?</h3>
+        <p>Mainly real estate agencies, construction and renovation companies, and local hospitality businesses like salons.</p>
+      </div>
+      <div></div>
+    </div>
+    <div class="case">
+      <div><span class="tag tag-re" style="background:var(--muted)">Q</span></div>
+      <div>
+        <h3 style="font-size:17px;">How much does a site cost?</h3>
+        <p>A launch site is $500–800 flat. An optional care plan with hosting and monthly updates is $150/month.</p>
+      </div>
+      <div></div>
+    </div>
+    <div class="case">
+      <div><span class="tag tag-re" style="background:var(--muted)">Q</span></div>
+      <div>
+        <h3 style="font-size:17px;">How long does a build take?</h3>
+        <p>About a week from an approved mockup to a live, launch-ready site.</p>
+      </div>
+      <div></div>
+    </div>
+  </section>
+</div>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Want a free mockup of your site?</h2>
+    <p>Send your business name and city — you'll get a homepage concept back, no obligation. If it's not a fit, no hard feelings.</p>
+    <div class="contact-actions">
+      <a class="btn" href="mailto:jpdigitalai@gmail.com">Email</a>
+      <a class="btn" href="https://wa.me/2349030123407">WhatsApp</a>
+    </div>
+  </div>
+  <div class="wrap">
+    <footer>
+      <span>Studio Log — web design for local businesses</span>
+      <span>jpdigitalai@gmail.com · WhatsApp +234 903 012 3407</span>
+    </footer>
+  </div>
+</section>
+
+</body>
+</html>
